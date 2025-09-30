@@ -1,10 +1,10 @@
 {
   "licenses": [
     {
-      "key": "TEST-001",
-      "hwid": "MACHINE_GUID_test",
-      "expires_at": "2025-12-31 23:59:59",
-      "customer": "Test User"
+      "key": "44",
+      "hwid": "MACHINE_GUID_fea30539-6e43-4650-9303-a88043174d0e",
+      "expires_at": "30-09-2026 23:59",
+      "customer": "moja licka"
     }
   ]
 }
