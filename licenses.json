@@ -1,0 +1,10 @@
+{
+  "licenses": [
+    {
+      "key": "TEST-001",
+      "hwid": "MACHINE_GUID_test",
+      "expires_at": "2025-12-31 23:59:59",
+      "customer": "Test User"
+    }
+  ]
+}
